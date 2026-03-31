@@ -262,7 +262,7 @@ def hcp2bids(input_dir, output_dir, s_link = False):
             
             dwi_json_dict = {}
             dwi_json_dict["EffectiveEchoSpacing"] = 0.00078
-            dwi_json_dict["TotalReadoutTime"] = 0.60
+            dwi_json_dict["TotalReadoutTime"] = 0.11154
             dwi_json_dict["EchoTime"] = 0.08950
         
             if dwi_file[-9:-7] == 'LR':
@@ -295,7 +295,7 @@ def hcp2bids(input_dir, output_dir, s_link = False):
             print(path_filename)
             dwi_json_dict = {}
             dwi_json_dict["EffectiveEchoSpacing"] = 0.00078
-            dwi_json_dict["TotalReadoutTime"] = 0.60
+            dwi_json_dict["TotalReadoutTime"] = 0.11154
             dwi_json_dict["EchoTime"] = 0.08950
             
             if filename_split[-1].split('_')[-2][:2] == 'LR':
